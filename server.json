@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.mobilenext/mcp",
+  "title": "Mobile Next MCP",
+  "description": "Real iOS and Android devices in the cloud for AI agents. Remote server, nothing to install.",
+  "repository": {
+    "url": "https://github.com/mobile-next/mobilenext-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "websiteUrl": "https://mobilenext.ai/docs/cloud/introduction",
+  "icons": [
+    {
+      "src": "https://mobilenext.ai/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.mobilenext.ai/mcp"
+    }
+  ]
+}
